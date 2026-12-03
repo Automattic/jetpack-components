@@ -9,6 +9,9 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Update package dependencies.
 
+### Fixed
+- Pricing table: Line up the last feature row's name with its values.
+
 ## [8.0.1] - 2026-12-01
 ### Changed
 - Update package dependencies. [#55595]
