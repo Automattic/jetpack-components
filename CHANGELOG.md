@@ -2,15 +2,12 @@
 
 ### This is a list detailing changes for the Jetpack RNA Components package releases.
 
-## [8.0.2-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [8.0.2] - 2026-12-04
 ### Changed
-- Update package dependencies.
+- Update package dependencies. [#55619] [#55621]
 
 ### Fixed
-- Pricing table: Line up the last feature row's name with its values.
+- Pricing table: Line up the last feature row's name with its values. [#55688]
 
 ## [8.0.1] - 2026-12-01
 ### Changed
@@ -2111,7 +2108,7 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Update node version requirement to 14.16.1
 
-[8.0.2-alpha]: https://github.com/Automattic/jetpack-components/compare/8.0.1...8.0.2-alpha
+[8.0.2]: https://github.com/Automattic/jetpack-components/compare/8.0.1...8.0.2
 [8.0.1]: https://github.com/Automattic/jetpack-components/compare/8.0.0...8.0.1
 [8.0.0]: https://github.com/Automattic/jetpack-components/compare/7.1.0...8.0.0
 [7.1.0]: https://github.com/Automattic/jetpack-components/compare/7.0.0...7.1.0
