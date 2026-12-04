@@ -1,6 +1,6 @@
 {
 	"name": "@automattic/jetpack-components",
-	"version": "8.0.2-alpha",
+	"version": "8.0.2",
 	"description": "Jetpack Components Package",
 	"homepage": "https://github.com/Automattic/jetpack/tree/HEAD/projects/js-packages/components/#readme",
 	"bugs": {
@@ -97,10 +97,10 @@
 		"extends @wordpress/browserslist-config"
 	],
 	"dependencies": {
-		"@automattic/jetpack-api": "^2.2.7-alpha",
+		"@automattic/jetpack-api": "^2.2.7",
 		"@automattic/jetpack-boost-score-api": "^1.4.0",
 		"@automattic/jetpack-script-data": "^0.7.0",
-		"@automattic/number-formatters": "^1.3.4-alpha",
+		"@automattic/number-formatters": "^1.3.4",
 		"@babel/runtime": "^7",
 		"@gravatar-com/hovercards": "0.17.0",
 		"@wordpress/a11y": "5.1.0",
@@ -120,12 +120,12 @@
 		"js-sha256": "0.11.1",
 		"prop-types": "^15.7.2",
 		"qrcode.react": "4.2.0",
-		"social-logos": "^3.4.4-alpha",
+		"social-logos": "^3.4.4",
 		"uplot": "1.6.31",
 		"uplot-react": "1.1.4"
 	},
 	"devDependencies": {
-		"@automattic/jetpack-base-styles": "^2.0.2-alpha",
+		"@automattic/jetpack-base-styles": "^2.0.2",
 		"@babel/core": "7.29.16",
 		"@jest/globals": "30.5.2",
 		"@storybook/addon-docs": "10.6.3",
