@@ -2,6 +2,13 @@
 
 ### This is a list detailing changes for the Jetpack RNA Components package releases.
 
+## [9.0.0-alpha] - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Removed
+- Remove the unused `BoostScoreGraph` and `Popover` components, the `isFirstMonthTrial` helper, and the unexported `getSiteAdminUrl` tool. Use `Popover` from `@wordpress/ui` instead of the removed `Popover`.
+
 ## [8.0.3] - 2026-12-07
 ### Changed
 - Update dependencies.
@@ -2112,6 +2119,7 @@
 ### Changed
 - Update node version requirement to 14.16.1
 
+[9.0.0-alpha]: https://github.com/Automattic/jetpack-components/compare/8.0.3...9.0.0-alpha
 [8.0.3]: https://github.com/Automattic/jetpack-components/compare/8.0.2...8.0.3
 [8.0.2]: https://github.com/Automattic/jetpack-components/compare/8.0.1...8.0.2
 [8.0.1]: https://github.com/Automattic/jetpack-components/compare/8.0.0...8.0.1

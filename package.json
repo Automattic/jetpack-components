@@ -1,6 +1,6 @@
 {
 	"name": "@automattic/jetpack-components",
-	"version": "8.0.3",
+	"version": "9.0.0-alpha",
 	"description": "Jetpack Components Package",
 	"homepage": "https://github.com/Automattic/jetpack/tree/HEAD/projects/js-packages/components/#readme",
 	"bugs": {
@@ -120,9 +120,7 @@
 		"js-sha256": "0.11.1",
 		"prop-types": "^15.7.2",
 		"qrcode.react": "4.2.0",
-		"social-logos": "^3.4.4",
-		"uplot": "1.6.31",
-		"uplot-react": "1.1.4"
+		"social-logos": "^3.4.4"
 	},
 	"devDependencies": {
 		"@automattic/jetpack-base-styles": "^2.0.2",

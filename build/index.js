@@ -17,7 +17,6 @@ export { default as JetpackVaultPressBackupLogo } from './components/jetpack-vau
 export { default as getRedirectUrl } from './tools/jp-redirect/index.js';
 export { loadMediaLibrary } from './tools/load-media-library/index.js';
 export { default as getProductCheckoutUrl } from './tools/get-product-checkout-url/index.js';
-export { isFirstMonthTrial } from './tools/pricing-utils/index.js';
 export { default as AutomatticBylineLogo } from './components/automattic-byline-logo/index.js';
 export { default as AutomatticIconLogo } from './components/automattic-icon-logo/index.js';
 export { default as AutomatticForAgenciesLogo } from './components/automattic-for-agencies-logo/index.js';
@@ -47,12 +46,10 @@ export { default as LoadingPlaceholder } from './components/loading-placeholder/
 export { default as TermsOfService } from './components/terms-of-service/index.js';
 export { default as PricingTable, PricingTableColumn, PricingTableHeader, PricingTableItem, } from './components/pricing-table/index.js';
 export { default as BoostScoreBar } from './components/boost-score-bar/index.js';
-export { default as BoostScoreGraph } from './components/boost-score-graph/index.js';
 export { default as ProductPrice } from './components/product-price/index.js';
 export { default as DotPager } from './components/dot-pager/index.js';
 export { default as DonutMeter } from './components/donut-meter/index.js';
 export { default as RecordMeterBar } from './components/record-meter-bar/index.js';
-export { default as Popover } from './components/popover/index.js';
 export { default as IndeterminateProgressBar } from './components/indeterminate-progress-bar/index.js';
 export { default as ActionPopover } from './components/action-popover/index.js';
 export { default as UpsellBanner } from './components/upsell-banner/index.js';
