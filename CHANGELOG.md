@@ -2,12 +2,9 @@
 
 ### This is a list detailing changes for the Jetpack RNA Components package releases.
 
-## [9.0.1-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [9.0.1] - 2026-12-10
 ### Added
-- HighlightBanner: Add an optional icon before the copy.
+- HighlightBanner: Add an optional icon before the copy. [#53942]
 
 ## [9.0.0] - 2026-12-10
 ### Removed
@@ -2124,7 +2121,7 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Update node version requirement to 14.16.1
 
-[9.0.1-alpha]: https://github.com/Automattic/jetpack-components/compare/9.0.0...9.0.1-alpha
+[9.0.1]: https://github.com/Automattic/jetpack-components/compare/9.0.0...9.0.1
 [9.0.0]: https://github.com/Automattic/jetpack-components/compare/8.0.3...9.0.0
 [8.0.3]: https://github.com/Automattic/jetpack-components/compare/8.0.2...8.0.3
 [8.0.2]: https://github.com/Automattic/jetpack-components/compare/8.0.1...8.0.2
