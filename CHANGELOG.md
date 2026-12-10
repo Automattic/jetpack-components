@@ -6,6 +6,9 @@
 
 This is an alpha version! The changes listed here are not final.
 
+### Added
+- HighlightBanner: Add an optional icon before the copy.
+
 ### Removed
 - Remove the unused `BoostScoreGraph` and `Popover` components, the `isFirstMonthTrial` helper, and the unexported `getSiteAdminUrl` tool. Use `Popover` from `@wordpress/ui` instead of the removed `Popover`.
 - Remove the `AutomatticBylineLogo` export; the byline is now rendered directly by `JetpackFooter`.
