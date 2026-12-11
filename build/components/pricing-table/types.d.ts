@@ -55,7 +55,7 @@ export type PricingTableHeaderProps = {
      */
     title?: string;
     /**
-     * Items to show in a header.
+     * Items to show in a header. If there is only one element, it sits at the bottom of the header.
      */
     children: ReactNode;
 };

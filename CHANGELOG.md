@@ -2,6 +2,13 @@
 
 ### This is a list detailing changes for the Jetpack RNA Components package releases.
 
+## [9.0.3-alpha] - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Fixed
+- Pricing table: Place a header's only element at the bottom of the header, where a priced header puts its button.
+
 ## [9.0.2] - 2026-12-10
 ### Changed
 - Update dependencies.
@@ -2125,6 +2132,7 @@
 ### Changed
 - Update node version requirement to 14.16.1
 
+[9.0.3-alpha]: https://github.com/Automattic/jetpack-components/compare/9.0.2...9.0.3-alpha
 [9.0.2]: https://github.com/Automattic/jetpack-components/compare/9.0.1...9.0.2
 [9.0.1]: https://github.com/Automattic/jetpack-components/compare/9.0.0...9.0.1
 [9.0.0]: https://github.com/Automattic/jetpack-components/compare/8.0.3...9.0.0
