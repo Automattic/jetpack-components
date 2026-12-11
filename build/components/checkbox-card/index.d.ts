@@ -14,6 +14,6 @@ export declare function CheckboxCardGrid({ children, className }: CheckboxCardGr
  * @param {CheckboxCardProps} props - Component props.
  * @return {JSX.Element} The card.
  */
-export default function CheckboxCard({ id, name, title, illustration, checked, onChange, previewUrl, onPreviewClick, disabled, }: CheckboxCardProps): JSX.Element;
+export default function CheckboxCard({ id, name, title, illustration, checked, onChange, disabled, actions, }: CheckboxCardProps): JSX.Element;
 export { CheckboxCard };
 export type { CheckboxCardProps, CheckboxCardGridProps };
