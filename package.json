@@ -121,7 +121,7 @@
 		"js-sha256": "0.11.1",
 		"prop-types": "^15.7.2",
 		"qrcode.react": "4.2.0",
-		"social-logos": "^3.4.4"
+		"social-logos": "^3.4.5-alpha"
 	},
 	"devDependencies": {
 		"@automattic/jetpack-base-styles": "^2.0.2",
