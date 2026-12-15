@@ -16,14 +16,15 @@ import styles from './style.module.scss';
  * @param {ProductPriceProps} props - Component props.
  * @return {ReactNode} Price react component.
  */
-const ProductPrice = ({ price, offPrice, currency = '', showNotOffPrice = true, hideDiscountLabel = true, promoLabel = '', legend = __('/month, paid yearly', 'jetpack-components'), isNotConvenientPrice = false, hidePriceFraction = false, children, variant = 'default', }) => {
+const ProductPrice = ({ price, offPrice, discountPercentage, currency = '', showNotOffPrice = true, hideDiscountLabel = true, promoLabel = '', legend = __('/month, paid yearly', 'jetpack-components'), isNotConvenientPrice = false, hidePriceFraction = false, children, variant = 'default', }) => {
     if ((price == null && offPrice == null) || !currency) {
         return null;
     }
     showNotOffPrice = showNotOffPrice && offPrice != null;
-    const discount = typeof price === 'number' && typeof offPrice === 'number'
-        ? Math.floor(((price - offPrice) / price) * 100)
-        : 0;
+    const discount = discountPercentage ??
+        (typeof price === 'number' && typeof offPrice === 'number'
+            ? Math.floor(((price - offPrice) / price) * 100)
+            : 0);
     const showDiscountLabel = !hideDiscountLabel && discount && discount > 0;
     const discountElt = showDiscountLabel ? discount + __('% off', 'jetpack-components') : null;
     if (variant === 'simple') {

@@ -6,6 +6,9 @@
 
 This is an alpha version! The changes listed here are not final.
 
+### Added
+- ProductPrice: Allow callers to provide a discount percentage calculated from unrounded prices.
+
 ### Changed
 - Update package dependencies.
 
