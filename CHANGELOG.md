@@ -2,23 +2,20 @@
 
 ### This is a list detailing changes for the Jetpack RNA Components package releases.
 
-## [10.0.0-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [10.0.0] - 2026-12-16
 ### Added
-- Pricing table: Add a shared comparison for free, paid and bundle offers.
-- ProductPrice: Allow callers to provide a discount percentage calculated from unrounded prices.
+- Pricing table: Add a shared comparison for free, paid and bundle offers. [#56157]
+- ProductPrice: Allow callers to provide a discount percentage calculated from unrounded prices. [#56154]
 
 ### Changed
-- Update package dependencies.
+- Update package dependencies. [#55217]
 
 ### Removed
-- CheckboxCard: Replace the `previewUrl` and `onPreviewClick` props with an `actions` slot, so each consumer renders its own links under the title.
+- CheckboxCard: Replace the `previewUrl` and `onPreviewClick` props with an `actions` slot, so each consumer renders its own links under the title. [#55909]
 
 ### Fixed
-- Pricing: Show consistent discounts and billing periods when comparing plans.
-- Pricing table: Place a header's only element at the bottom of the header, where a priced header puts its button.
+- Pricing: Show consistent discounts and billing periods when comparing plans. [#56253]
+- Pricing table: Place a header's only element at the bottom of the header, where a priced header puts its button. [#56015]
 
 ## [9.0.2] - 2026-12-10
 ### Changed
@@ -2143,7 +2140,7 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Update node version requirement to 14.16.1
 
-[10.0.0-alpha]: https://github.com/Automattic/jetpack-components/compare/9.0.2...10.0.0-alpha
+[10.0.0]: https://github.com/Automattic/jetpack-components/compare/9.0.2...10.0.0
 [9.0.2]: https://github.com/Automattic/jetpack-components/compare/9.0.1...9.0.2
 [9.0.1]: https://github.com/Automattic/jetpack-components/compare/9.0.0...9.0.1
 [9.0.0]: https://github.com/Automattic/jetpack-components/compare/8.0.3...9.0.0
