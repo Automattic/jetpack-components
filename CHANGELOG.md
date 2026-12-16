@@ -17,6 +17,7 @@ This is an alpha version! The changes listed here are not final.
 - CheckboxCard: Replace the `previewUrl` and `onPreviewClick` props with an `actions` slot, so each consumer renders its own links under the title.
 
 ### Fixed
+- Pricing: Show consistent discounts and billing periods when comparing plans.
 - Pricing table: Place a header's only element at the bottom of the header, where a priced header puts its button.
 
 ## [9.0.2] - 2026-12-10

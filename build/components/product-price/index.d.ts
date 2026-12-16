@@ -9,3 +9,4 @@ import type { FC } from 'react';
 declare const ProductPrice: FC<ProductPriceProps>;
 export default ProductPrice;
 export * from './price.tsx';
+export { getProductPrice, getPriceDescription } from './pricing.ts';
