@@ -128,7 +128,7 @@
 		"social-logos": "^3.4.5-alpha"
 	},
 	"devDependencies": {
-		"@automattic/jetpack-base-styles": "^2.0.2",
+		"@automattic/jetpack-base-styles": "^2.0.3-alpha",
 		"@babel/core": "7.29.16",
 		"@jest/globals": "30.5.2",
 		"@storybook/addon-docs": "10.6.3",
