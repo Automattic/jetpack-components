@@ -7,6 +7,7 @@
 This is an alpha version! The changes listed here are not final.
 
 ### Added
+- Pricing table: Add a shared comparison for free, paid and bundle offers.
 - ProductPrice: Allow callers to provide a discount percentage calculated from unrounded prices.
 
 ### Changed

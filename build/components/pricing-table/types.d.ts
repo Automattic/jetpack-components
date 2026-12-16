@@ -43,7 +43,7 @@ export type PricingTableColumnProps = {
     /**
      * Items to show in a column.
      */
-    children: ReactElement[];
+    children: (ReactElement | ReactElement[])[];
     /**
      * Additional CSS class name to apply to the column.
      */
