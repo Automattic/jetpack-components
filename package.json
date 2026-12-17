@@ -1,6 +1,6 @@
 {
 	"name": "@automattic/jetpack-components",
-	"version": "10.0.0",
+	"version": "10.0.1",
 	"description": "Jetpack Components Package",
 	"homepage": "https://github.com/Automattic/jetpack/tree/HEAD/projects/js-packages/components/#readme",
 	"bugs": {
@@ -128,7 +128,7 @@
 		"social-logos": "^3.4.5"
 	},
 	"devDependencies": {
-		"@automattic/jetpack-base-styles": "^2.0.3-alpha",
+		"@automattic/jetpack-base-styles": "^2.0.3",
 		"@babel/core": "7.29.16",
 		"@jest/globals": "30.5.2",
 		"@storybook/addon-docs": "10.6.3",
