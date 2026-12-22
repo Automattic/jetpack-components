@@ -2,23 +2,22 @@
 	"name": "automattic/js-components",
 	"description": "Jetpack Components Package.",
 	"license": "GPL-2.0-or-later",
-	"require": {},
+	"extra": {
+		"changelogger": {
+			"link-template": "https://github.com/Automattic/jetpack-components/compare/${old}...${new}"
+		},
+		"mirror-repo": "Automattic/jetpack-components",
+		"npmjs-autopublish": true,
+		"textdomain": "jetpack-components"
+	},
 	"scripts": {
-		"build-production": [
+		"build-development": [
 			"pnpm run build"
 		],
-		"build-development": [
+		"build-production": [
 			"pnpm run build"
 		],
 		"test-js": "pnpm run test",
 		"test-js-coverage": "pnpm run test-coverage"
-	},
-	"extra": {
-		"npmjs-autopublish": true,
-		"mirror-repo": "Automattic/jetpack-components",
-		"textdomain": "jetpack-components",
-		"changelogger": {
-			"link-template": "https://github.com/Automattic/jetpack-components/compare/${old}...${new}"
-		}
 	}
 }

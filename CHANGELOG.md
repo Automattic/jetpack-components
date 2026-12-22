@@ -2,6 +2,10 @@
 
 ### This is a list detailing changes for the Jetpack RNA Components package releases.
 
+## [10.0.4-alpha] - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
 ## [10.0.3] - 2026-12-21
 ### Changed
 - Update package dependencies. [#56457]
@@ -2152,6 +2156,7 @@
 ### Changed
 - Update node version requirement to 14.16.1
 
+[10.0.4-alpha]: https://github.com/Automattic/jetpack-components/compare/10.0.3...10.0.4-alpha
 [10.0.3]: https://github.com/Automattic/jetpack-components/compare/10.0.2...10.0.3
 [10.0.2]: https://github.com/Automattic/jetpack-components/compare/10.0.1...10.0.2
 [10.0.1]: https://github.com/Automattic/jetpack-components/compare/10.0.0...10.0.1
