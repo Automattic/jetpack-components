@@ -1,6 +1,6 @@
 {
 	"name": "@automattic/jetpack-components",
-	"version": "10.0.4",
+	"version": "10.0.5-alpha",
 	"description": "Jetpack Components Package",
 	"homepage": "https://github.com/Automattic/jetpack/tree/HEAD/projects/js-packages/components/#readme",
 	"bugs": {
@@ -104,7 +104,7 @@
 		"@automattic/jetpack-api": "^2.2.9",
 		"@automattic/jetpack-boost-score-api": "^1.4.2",
 		"@automattic/jetpack-script-data": "^0.7.2",
-		"@automattic/number-formatters": "^1.5.1",
+		"@automattic/number-formatters": "^1.5.2-alpha",
 		"@babel/runtime": "^7",
 		"@gravatar-com/hovercards": "0.17.0",
 		"@wordpress/a11y": "5.2.0",
@@ -129,7 +129,7 @@
 	},
 	"devDependencies": {
 		"@automattic/jetpack-base-styles": "^2.1.1-alpha",
-		"@babel/core": "7.29.16",
+		"@babel/core": "7.29.21",
 		"@jest/globals": "30.5.2",
 		"@storybook/addon-docs": "10.6.3",
 		"@storybook/react": "10.6.3",
